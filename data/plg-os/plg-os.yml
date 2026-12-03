@@ -1,0 +1,12 @@
+name: "PLG OS"
+description: "Product-led growth toolkit for SaaS with referral programs and rewards, plus in-app onboarding, surveys and gamification, installed as React embeds or via API. Free to start."
+source_url: "https://www.plgos.com/"
+category: "Referral Programs"
+tags:
+  - "saas"
+  - "referral"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/plgos.com.ico"
+markdown: "## Overview\n\nPLG OS gives SaaS teams referral loops with rewards alongside guided onboarding, in-app feedback and NPS, and streaks, points and badges. Modules install as React embeds or through the API, with webhooks.\n\n## Pricing\n\nFree to start, paid plans available.\n\n## Links\n\n- Website: <https://www.plgos.com/>\n"
+updated_at: "2026-12-04 00:50"
